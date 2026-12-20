@@ -4,12 +4,12 @@
 <img width="100%" alt="Mavrixdev banner" src="./assets/mavrix-banner.svg" />
 
 <a href="https://mavrixdev.id.vn">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=23&duration=3200&pause=850&color=22D3EE&center=true&vCenter=true&width=760&height=65&lines=Hi%2C+I'm+Nguy%E1%BB%85n+Th%E1%BA%A1c+M%E1%BA%ADu+(Mavrixdev);Web+%26+Backend+%E2%80%A2+AI+%E2%80%A2+IoT+ESP32;Turning+ideas+into+real+products" alt="Mavrixdev introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=23&duration=3200&pause=850&color=E6E3DA&center=true&vCenter=true&width=760&height=65&lines=Hi%2C+I'm+Nguy%E1%BB%85n+Th%E1%BA%A1c+M%E1%BA%ADu+(Mavrixdev);Web+%26+Backend+%E2%80%A2+AI+%E2%80%A2+IoT+ESP32;Turning+ideas+into+real+products" alt="Mavrixdev introduction" />
 </a>
 
 **Web & Backend Developer · AI & Automation · IoT Explorer**
 
-Đắk Lắk, Vietnam 🇻🇳 · Building practical software, AI tools & hardware experiments
+Đắk Lắk, Vietnam · Building practical software, AI tools & hardware experiments
 
 <br/>
 
@@ -29,7 +29,7 @@ const mavrixdev = {
   name: "Nguyễn Thạc Mậu",
   alias: "Mavrixdev",
   website: "https://mavrixdev.id.vn",
-  location: "Đắk Lắk, Vietnam 🇻🇳",
+  location: "Đắk Lắk, Vietnam",
   background: "Electrical & Electronics Engineering Technology",
   focus: ["Web & Backend", "AI Applications", "Automation", "IoT & Embedded"],
   exploring: ["ESP32 / ESP8266", "Next.js & FastAPI", "AI Image & LLM Workflows"],
